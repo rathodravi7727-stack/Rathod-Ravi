@@ -1,0 +1,837 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProteinX — Dessert-Coded Protein Bars &amp; Supplements</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="026a9e588013b39d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#10B981',
+        'cherry-pop': '#BE123C',
+        'ice-tint': '#F4F7FB',
+        'light-primary': '#95002A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BE123C',
+        'light-on-primary-container': '#FFD0D2',
+        'light-secondary': '#006C49',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#6CF8BB',
+        'light-on-secondary-container': '#00714D',
+        'light-tertiary': '#00524B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006C63',
+        'light-on-tertiary-container': '#97EADE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAFE',
+        'light-on-background': '#181C1F',
+        'light-surface': '#F7FAFE',
+        'light-surface-dim': '#D7DADE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F8',
+        'light-surface-container': '#EBEEF2',
+        'light-surface-container-high': '#E5E8EC',
+        'light-surface-container-highest': '#E0E3E7',
+        'light-on-surface': '#181C1F',
+        'light-surface-variant': '#FFDADB',
+        'light-on-surface-variant': '#5B4041',
+        'light-outline': '#8F6F70',
+        'light-outline-variant': '#E3BDBF',
+        'light-inverse-surface': '#2D3134',
+        'light-inverse-on-surface': '#EEF1F5',
+        'light-inverse-primary': '#FFB2B7',
+        'dark-primary': '#FFB2B7',
+        'dark-on-primary': '#67001B',
+        'dark-primary-container': '#BE123C',
+        'dark-on-primary-container': '#FFD0D2',
+        'dark-secondary': '#4EDEA3',
+        'dark-on-secondary': '#003824',
+        'dark-secondary-container': '#00A572',
+        'dark-on-secondary-container': '#002114',
+        'dark-tertiary': '#82D5CA',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#006C63',
+        'dark-on-tertiary-container': '#97EADE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101417',
+        'dark-on-background': '#E0E3E7',
+        'dark-surface': '#101417',
+        'dark-surface-dim': '#101417',
+        'dark-surface-bright': '#363A3D',
+        'dark-surface-container-lowest': '#0B0F12',
+        'dark-surface-container-low': '#181C1F',
+        'dark-surface-container': '#1C2023',
+        'dark-surface-container-high': '#262A2E',
+        'dark-surface-container-highest': '#313538',
+        'dark-on-surface': '#E0E3E7',
+        'dark-surface-variant': '#5B4041',
+        'dark-on-surface-variant': '#E3BDBF',
+        'dark-outline': '#AA888A',
+        'dark-outline-variant': '#5B4041',
+        'dark-inverse-surface': '#E0E3E7',
+        'dark-inverse-on-surface': '#2D3134',
+        'dark-inverse-primary': '#BB0F3A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'card-flip': '280ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=DM+Sans:wght@400;600;700&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Sticky Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b-2 border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary font-display text-title-lg transition-transform duration-state-change ease-state-change group-hover:rotate-12">X</span>
+          <span class="font-display text-headline-md text-light-on-surface tracking-tight" data-design-text-token="headline-md">ProteinX</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#mission" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Our Mission</a>
+          <a href="#bars-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Protein Bars</a>
+          <a href="#supplements-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Supplements</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="bag-button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary text-light-on-secondary border-2 border-light-secondary px-5 py-2.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Bag (<span id="bag-count" class="tabular-nums">0</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section: Oversized Typographic Hero + Stacked Product Showcase -->
+      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Oversized Headline & CTAs -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span class="inline-flex items-center gap-2 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-secondary px-4 py-1.5 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">auto_awesome</span>
+              DROP 04 · NOW LIVE
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Dessert-coded protein. Zero chalk.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              ProteinX builds ultra-indulgent protein bars and velvet-smooth daily supplements for people who want real bakery flavor and clean macros—without the dusty gym-bro energy.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-6 py-3 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-cherry-pop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                <span data-design-text-token="label-lg">Explore the Lineup</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#mission" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline-variant px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                <span data-design-text-token="label-lg">Read Our Mission</span>
+              </a>
+            </div>
+
+            <!-- Macro Quick Strip -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+              <span class="rounded-full bg-light-surface-container-low border-2 border-light-outline-variant px-3.5 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">22–25G PROTEIN</span>
+              <span class="rounded-full bg-light-surface-container-low border-2 border-light-outline-variant px-3.5 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1G SUGAR</span>
+              <span class="rounded-full bg-light-surface-container-low border-2 border-light-outline-variant px-3.5 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">PLANT + WHEY</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Stacked Product Showcase -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXftRIGbptHfOsvN-B2cfH0rCIj0BSQ4l416cwD1r3Qp2_N1FvUAPB8JpYT-auvLV2U5u9io7oj_ANfyYIFSurvL0FmxP9N410JwKx4bCoYLf_i0VHpwlVVGKaFLcuHSqqiDWpZnfVZXXTnOnmVtsXr-Mgo7pkWe0Q0pRGHZnbTTdaj6FowlYuW0RS4H-_GbtdJfGvWiqFndsbwJ6IFacmS7SDUOhDx3PDsBMy-B4gh4z8AjwPEBU1CfecpauO" alt="ProteinX crimson cherry and mint protein bars stacked beside a matte-white supplement tub" class="w-full h-80 object-cover rounded-md" data-stitch-original-src="2c08fce3d1aa6cfe===../../images/hero_protein_collage.jpg">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- COMPONENT: card-interactive -->
+              <a href="#bars-section" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-xl bg-light-surface-variant text-light-on-surface-variant border-2 border-light-primary p-5 flex flex-col gap-2 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+                <header class="flex items-center justify-between gap-2">
+                  <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Signature Bars</h2>
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+                </header>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">3 BAKERY FLAVORS · 22G</p>
+              </a>
+
+              <!-- COMPONENT: card-interactive-2 -->
+              <a href="#supplements-section" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="rounded-xl bg-light-secondary-container text-light-on-secondary-container border-2 border-light-secondary p-5 flex flex-col gap-2 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+                <header class="flex items-center justify-between gap-2">
+                  <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daily Powders</h2>
+                  <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">arrow_outward</span>
+                </header>
+                <p class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">3 SMOOTH TUBS · 25G</p>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Mission & Impact Split Section -->
+      <section id="mission" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pb-section">
+        <div class="rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Mission Statement -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="inline-flex self-start items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-mono text-mono-md" data-design-text-token="mono-md">
+                OUR MISSION
+              </span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Killing the boring, chalky protein era.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Protein shouldn’t taste like drywall or feel like a punishment. ProteinX aspires to turn daily nutrition into a genuine craving—combining transparent bio-fermented &amp; grass-fed proteins with real dessert craft and zero-waste packaging.
+              </p>
+
+              <!-- Impact Metrics -->
+              <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm">
+                <div class="rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-display text-headline-lg-mobile text-light-primary tabular-nums" data-design-text-token="headline-lg-mobile">0g</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Added sugar</span>
+                </div>
+                <div class="rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-display text-headline-lg-mobile text-light-secondary tabular-nums" data-design-text-token="headline-lg-mobile">100%</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Real inclusions</span>
+                </div>
+                <div class="rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-gutter-md flex flex-col gap-1">
+                  <span class="font-display text-headline-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="headline-lg-mobile">42%</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lower carbon</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 3-Pillar Mission Cards -->
+            <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-low border-2 border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-4">
+                  <header class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline text-title-lg text-light-on-surface whitespace-nowrap" data-design-text-token="title-lg">Bakery First</h3>
+                    <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">01</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Every bar is cold-whipped with freeze-dried Morello cherries, ceremonial Uji matcha, and real dark cacao nibs.
+                  </p>
+                </div>
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">NO ARTIFICIAL AFTERTASTE</span>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-low border-2 border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-4">
+                  <header class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline text-title-lg text-light-on-surface whitespace-nowrap" data-design-text-token="title-lg">Open Lab</h3>
+                    <span class="rounded-full bg-light-surface-variant text-light-on-surface-variant px-3 py-1 font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">02</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    We publish third-party heavy metal &amp; amino-acid lab tests on every batch—fuel for late-night study sprints and morning runs alike.
+                  </p>
+                </div>
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">BATCH-VERIFIED CLEAN</span>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-low border-2 border-light-outline-variant p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-4">
+                  <header class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline text-title-lg text-light-on-surface whitespace-nowrap" data-design-text-token="title-lg">Refill Culture</h3>
+                    <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-mono text-mono-md tabular-nums shrink-0" data-design-text-token="mono-md">03</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Compostable bar wrappers and infinitely recyclable aluminum supplement tubs keep single-use plastic out of your gym bag.
+                  </p>
+                </div>
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">PLANET-POSITIVE</span>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Catalog Section -->
+      <section id="catalog" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pb-section flex flex-col gap-gutter-xl">
+
+        <!-- Catalog Header + Filter Pills -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">
+              The Full Lineup
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Tap <span class="font-mono text-mono-md text-light-primary">Macros</span> on any product card to flip for full nutrition facts.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter products by category">
+            <!-- COMPONENT: chip-filter-active -->
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">All Drops (6)</span>
+            </button>
+
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="bars" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline-variant px-5 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-primary">
+              <span data-design-text-token="label-lg">Protein Bars (3)</span>
+            </button>
+
+            <!-- COMPONENT: chip-action -->
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="supplements" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline-variant px-5 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary hover:text-light-primary">
+              <span data-design-text-token="label-lg">Supplements (3)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Row 1: Signature Protein Bars -->
+        <div id="bars-section" data-category-group="bars" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Signature Protein Bars
+            </h3>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 BARS PER BOX</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Bar 1: Cherry Bomb Crunch -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="bars" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">22G PROTEIN</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$36</span>
+                </div>
+
+                <!-- Front Face -->
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBj4CaFO2h1daXYIdEcoAOg6nAD4o1Fk4_fXYpYIJWZJ0uSNTI4WJojtNj5iSH5ZpiSJM5wKk1bH4Zz2VZWXTzeA-yOCsDh7ucRiOGz5eulu7zu6OXyZKCCpMsomPburi8xMty5M5MUclFFqzdsp6n0n7ALydiemWIZKKsrAvVjs_qguqdSHtSp8bIehw823U1xNtSnkIK1pEVCdVzWYyCReGYAG67awxofeS9yGB6ao4ODINjyxYca" alt="Cherry Bomb Crunch protein bar broken in half with dark chocolate and freeze-dried cherries" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="1b5a777dff3dfb66===../../images/bar_cherry_bomb.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cherry Bomb Crunch</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tart Morello cherry + dark cacao nibs in a whipped fudge core.</p>
+                  </header>
+                </div>
+
+                <!-- Back Face (Nutrition Facts) -->
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">1 BAR (55G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">190</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-primary">22g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Net Carbs</dt>
+                      <dd class="text-light-on-surface">6g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">1g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Grass-fed whey + pea isolate, Morello cherries, 72% cacao.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Cherry Bomb Crunch" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Bar 2: Matcha Yuzu Crisp -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="bars" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-secondary text-light-on-secondary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">20G PLANT</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$38</span>
+                </div>
+
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5aJD6MActNnuCd2NmMBtB34FHAFll8TjMFJajF5q08DqyMDaVbxJI35uCjGbZrQY-gzbLs0E7al5_lx29Uo7DLOdri8nb4MsqntrkBQlseXkaRoeSQS-acnqpxkFgHhZ_onT3TisglGsPKy4rVHlyl9EI88Xk4khQuPBQlLoDPY0JgT05y2cHzhCetXSOjJKH7THgHqw2Mv5wgLRagHLpPC9v7-MTWAM2EVy68MbfB27DMYFAFKK66w" alt="Matcha Yuzu Crisp protein bar with white chocolate drizzle and rice puffs" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="212790559fb7b26a===../../images/bar_matcha_yuzu.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Matcha Yuzu Crisp</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Ceremonial Uji matcha, yuzu zest, and toasted quinoa crisps.</p>
+                  </header>
+                </div>
+
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1 BAR (54G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">185</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-secondary">20g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Net Carbs</dt>
+                      <dd class="text-light-on-surface">7g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">1g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">100% vegan fava + pumpkin seed protein, Uji matcha, yuzu oil.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Matcha Yuzu Crisp" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Bar 3: Salted Pretzel Fudge -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="bars" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">24G PROTEIN</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$36</span>
+                </div>
+
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcEBQV8CHL1Em0Z_4--3pKLkuPnOGJIrwmn6QFJt3kwyGGOkLZsyOgqRL6PinA4lv3NJRrh4oGoY93P3uSHl2mUxVGwgb-R9wSq2itjfwW199XBHBzO5VW4yl2XHy76nc4w6k-wTQTCDmLHCgLFlQysaLutCjZARUAgg8_R7XwQ58wD5O7rSwQZLeHPuiAB8gs26wXuipfjQhBeUflANsnGSQ3_A7mvcL6lRBaT-AqWhx2oDC_9v1qF46uqQ" alt="Salted Pretzel Fudge protein bar topped with crushed pretzel pieces and sea salt" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="143e80020179108b===../../images/bar_salted_pretzel.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Salted Pretzel Fudge</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Gooey caramel-fudge layer crowned with Maldon sea salt &amp; pretzel crunch.</p>
+                  </header>
+                </div>
+
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">1 BAR (58G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">210</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-primary">24g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Net Carbs</dt>
+                      <dd class="text-light-on-surface">5g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">0g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Milk protein isolate, chicory root fiber, roasted pretzel bits.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Salted Pretzel Fudge" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Row 2: Daily Protein Supplements -->
+        <div id="supplements-section" data-category-group="supplements" class="flex flex-col gap-gutter-md pt-gutter-md">
+          <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-gutter-sm">
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Daily Protein Supplements
+            </h3>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">30 SERVINGS PER TUB</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Supplement 1: Velvet Vanilla Bean Whey+ -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="supplements" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">25G WHEY+</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$54</span>
+                </div>
+
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMLBNVYF2gzosmvWNDQruOwkdUr3FTXE_ipVq73tEtA_JXypCiTZVmcVQw4LnQLSYeaKXX0affSq-qB0dAhnyMUBUXhnVKFqeUCDQnfgozh3Ax0Gd8eM5YmcVjt04Bxv-l6TbrwCTOCTdrEXJBkV5TT6G2B-xGlD1LnhvC_gLpTf2pCvk1IdQQH-E79E4QRhozPGfNHw7niKqSed2mu6bbYdQxdfjwkYNjknV3hjH5t_wNzZnPcDRcVIw" alt="Velvet Vanilla Bean Whey+ matte-white protein tub with vanilla bean pods" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="0771f5873991a585===../../images/tub_vanilla_whey.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Velvet Vanilla Bean</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cold-filtered grass-fed whey isolate infused with Madagascar vanilla.</p>
+                  </header>
+                </div>
+
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">1 SCOOP (31G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">115</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-primary">25g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">BCAAs</dt>
+                      <dd class="text-light-on-surface">5.8g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">0g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Instant-mix whey isolate + digestive enzymes for zero bloat.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Velvet Vanilla Bean" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Supplement 2: Iced Matcha Oat Isolate -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="supplements" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-secondary text-light-on-secondary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">24G PLANT</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$52</span>
+                </div>
+
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwHmh6j2DSf_ScM0v1xemlhFdXEmsEaNo1f2-dgCxdE0zH1WD-w-fQMphEo-d3szU-o461qeum7s-pJq5MRbILcQyjRfwRWRjPJ3eknk6PMYzzSTD8hibr6MLJ_9VgXpe96BrbXLpiUZ9jD5NXeRpp9O6UmjEzqnA_apzyZQCZpHSCjbOmesLjoMGO1AbEebb_SopJUdp8z4zAnn_FNNx4rG8iwnYlkh18j-DWC2O5vSlSBjoC46BkGUnmHw" alt="Iced Matcha Oat Isolate mint-green protein tub with a scoop of vibrant matcha powder" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="9286576485a20702===../../images/tub_matcha_isolate.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Iced Matcha Oat</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Creamy oat-milk plant protein with L-theanine for calm focus.</p>
+                  </header>
+                </div>
+
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1 SCOOP (33G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">125</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-secondary">24g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Caffeine</dt>
+                      <dd class="text-light-on-surface">45mg</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">0g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Organic pea + sprouted oat protein, shade-grown Uji matcha.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Iced Matcha Oat" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Supplement 3: Midnight Cherry Clear Protein -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="supplements" class="product-card h-full rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-5 flex flex-col justify-between gap-4 transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-light-primary">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">22G CLEAR</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$49</span>
+                </div>
+
+                <div class="card-front flex flex-col gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiVktzt5UyQdft3B9y65NHmigkB2-5ENUq9obJR1lN6sdgCrGXsLJc7MnLsWPbZ_gZqHHcSqY2PxlQa9GVQr1PYB1P3cm-sBHoybzSvTXMlrGYa155W3SzHbutN7iSNMHyED5DftpZNzpRz77tOhru2j9_MKVU4bXJ5idM9C4jw47wZDQI62u1tA6SV8D6EYW-0nELXDsVeKKqZ6iaVmO1W1cLDiI4TN5CHMz4K-gByOWcMZ_Dvy_FEsI" alt="Midnight Cherry Clear Protein tub beside a chilled ruby-red protein drink" class="w-full h-52 object-cover rounded-md border-2 border-light-surface-container" data-stitch-original-src="8cd22dc2b4070226===../../images/tub_cherry_clear.jpg">
+                  <header class="flex flex-col gap-1">
+                    <h4 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Midnight Cherry Clear</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Juicy, sparkling-ready clear protein that drinks like tart cherry soda.</p>
+                  </header>
+                </div>
+
+                <div class="card-back hidden rounded-md bg-light-surface-container-low border-2 border-light-outline-variant p-4 flex flex-col gap-3">
+                  <div class="flex items-center justify-between border-b-2 border-light-outline-variant pb-2">
+                    <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nutrition Facts</span>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">1 SCOOP (27G)</span>
+                  </div>
+                  <dl class="grid grid-cols-2 gap-2 font-mono text-mono-md tabular-nums">
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Calories</dt>
+                      <dd class="text-light-on-surface">90</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Protein</dt>
+                      <dd class="text-light-primary">22g</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Electrolytes</dt>
+                      <dd class="text-light-on-surface">320mg</dd>
+                    </div>
+                    <div class="flex justify-between bg-light-surface-container-lowest rounded-sm px-3 py-2">
+                      <dt class="text-light-on-surface-variant">Sugar</dt>
+                      <dd class="text-light-secondary">0g</dd>
+                    </div>
+                  </dl>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Hydrolyzed clear whey isolate, tart cherry extract, pink sea salt.</p>
+                </div>
+              </div>
+
+              <footer class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-surface-container">
+                <button type="button" class="flip-btn inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border-2 border-light-outline-variant px-4 py-2 font-label text-label-sm hover:border-light-primary">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">autorenew</span>
+                  <span class="flip-label" data-design-text-token="label-sm">Macros</span>
+                </button>
+                <button type="button" data-product="Midnight Cherry Clear" class="add-bag-btn inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary border-2 border-light-primary px-5 py-2 font-label text-label-lg hover:bg-cherry-pop">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t-2 border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-display text-title-md">X</span>
+            <span class="font-display text-headline-md" data-design-text-token="headline-md">ProteinX</span>
+          </div>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-80" data-design-text-token="body-md">
+            Dessert-coded nutrition for the post-boring era.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-lg">
+          <a href="#mission" class="hover:text-light-inverse-primary transition-colors duration-state-change">Mission</a>
+          <a href="#bars-section" class="hover:text-light-inverse-primary transition-colors duration-state-change">Bars</a>
+          <a href="#supplements-section" class="hover:text-light-inverse-primary transition-colors duration-state-change">Supplements</a>
+          <span class="font-mono text-mono-md text-light-inverse-primary">@proteinx.club</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Live Bag Toast -->
+  <div id="bag-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface border-2 border-light-primary px-5 py-3 font-label text-label-lg flex items-center gap-2">
+    <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span>
+    <span id="bag-toast-text">Added to bag</span>
+  </div>
+
+  <script>
+    (function () {
+      var bagCount = 0;
+      var bagCountEl = document.getElementById('bag-count');
+      var toastEl = document.getElementById('bag-toast');
+      var toastTextEl = document.getElementById('bag-toast-text');
+      var toastTimer = null;
+
+      // Category filtering
+      var filterButtons = document.querySelectorAll('.filter-chip');
+      var categoryGroups = document.querySelectorAll('[data-category-group]');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (b) {
+            var isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              b.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+              b.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+              b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+            }
+          });
+
+          categoryGroups.forEach(function (group) {
+            var groupCat = group.getAttribute('data-category-group');
+            if (selected === 'all' || selected === groupCat) {
+              group.classList.remove('hidden');
+            } else {
+              group.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Flip for Macros toggle
+      document.querySelectorAll('.flip-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('.product-card');
+          var front = card.querySelector('.card-front');
+          var back = card.querySelector('.card-back');
+          var label = btn.querySelector('.flip-label');
+          var showingBack = !back.classList.contains('hidden');
+
+          if (showingBack) {
+            back.classList.add('hidden');
+            front.classList.remove('hidden');
+            label.textContent = 'Macros';
+          } else {
+            front.classList.add('hidden');
+            back.classList.remove('hidden');
+            label.textContent = 'Photo';
+          }
+        });
+      });
+
+      // Add to Bag interaction
+      document.querySelectorAll('.add-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          bagCountEl.textContent = String(bagCount);
+          var productName = btn.getAttribute('data-product');
+          toastTextEl.textContent = 'Added ' + productName + ' to bag';
+          toastEl.classList.remove('hidden');
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toastEl.classList.add('hidden');
+          }, 2200);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

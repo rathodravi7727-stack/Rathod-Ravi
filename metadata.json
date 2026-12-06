@@ -1,0 +1,6 @@
+{
+  "name": "ProteinX",
+  "description": "Dessert-coded protein bars and velvet-smooth daily supplements with transparent macros and bakery-grade flavor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
